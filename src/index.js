@@ -2,8 +2,8 @@ import agoraToken from 'agora-token'; // 使用 agora-token (or agora-access-tok
 const { RtcTokenBuilder, RtcRole } = agoraToken;
 
 /* Conversational AI token server info */
-const APP_ID = 'df94333138b349cc9a1aebbd9fe4233a';
-const APP_CERTIFICATE = '8f9eeedb37bf4532bf182a2a5550eca9';
+const APP_ID = '<YOUR_APP_ID>';
+const APP_CERTIFICATE = '<YOUR_APP_CERTIFICATE>';
 
 export default {
   async fetch(request) {
